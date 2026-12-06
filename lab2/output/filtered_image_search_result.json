@@ -1,0 +1,143 @@
+{
+  "query": {
+    "id": "scottish_terrier_193",
+    "image_path": "data/pet_small/query/scottish_terrier_193.jpg",
+    "breed": "scottish_terrier",
+    "species": "dog"
+  },
+  "candidate_counts": {
+    "unfiltered_gallery": 740,
+    "same_species_gallery": 500
+  },
+  "where_filter": {
+    "species": {
+      "$eq": "dog"
+    }
+  },
+  "unfiltered": {
+    "search_seconds": 0.08668060000002242,
+    "metrics": {
+      "breed_precision_at_1": 1.0,
+      "breed_precision_at_3": 0.6666666666666666,
+      "breed_precision_at_5": 0.4,
+      "species_precision_at_1": 1.0,
+      "species_precision_at_3": 0.6666666666666666,
+      "species_precision_at_5": 0.8
+    },
+    "results": [
+      {
+        "rank": 1,
+        "id": "scottish_terrier_116",
+        "image_path": "data/pet_small/gallery/scottish_terrier_116.jpg",
+        "breed": "scottish_terrier",
+        "species": "dog",
+        "distance": 0.5119148344625731,
+        "breed_match": true,
+        "species_match": true
+      },
+      {
+        "rank": 2,
+        "id": "scottish_terrier_113",
+        "image_path": "data/pet_small/gallery/scottish_terrier_113.jpg",
+        "breed": "scottish_terrier",
+        "species": "dog",
+        "distance": 0.5272092948036554,
+        "breed_match": true,
+        "species_match": true
+      },
+      {
+        "rank": 3,
+        "id": "Maine_Coon_102",
+        "image_path": "data/pet_small/gallery/Maine_Coon_102.jpg",
+        "breed": "Maine_Coon",
+        "species": "cat",
+        "distance": 0.5367287257987381,
+        "breed_match": false,
+        "species_match": false
+      },
+      {
+        "rank": 4,
+        "id": "yorkshire_terrier_107",
+        "image_path": "data/pet_small/gallery/yorkshire_terrier_107.jpg",
+        "breed": "yorkshire_terrier",
+        "species": "dog",
+        "distance": 0.5461485056242125,
+        "breed_match": false,
+        "species_match": true
+      },
+      {
+        "rank": 5,
+        "id": "english_setter_115",
+        "image_path": "data/pet_small/gallery/english_setter_115.jpg",
+        "breed": "english_setter",
+        "species": "dog",
+        "distance": 0.5830099914101119,
+        "breed_match": false,
+        "species_match": true
+      }
+    ]
+  },
+  "filtered": {
+    "search_seconds": 0.004067299999974239,
+    "metrics": {
+      "breed_precision_at_1": 1.0,
+      "breed_precision_at_3": 0.6666666666666666,
+      "breed_precision_at_5": 0.6,
+      "species_precision_at_1": 1.0,
+      "species_precision_at_3": 1.0,
+      "species_precision_at_5": 1.0
+    },
+    "results": [
+      {
+        "rank": 1,
+        "id": "scottish_terrier_116",
+        "image_path": "data/pet_small/gallery/scottish_terrier_116.jpg",
+        "breed": "scottish_terrier",
+        "species": "dog",
+        "distance": 0.5119148344625731,
+        "breed_match": true,
+        "species_match": true
+      },
+      {
+        "rank": 2,
+        "id": "scottish_terrier_113",
+        "image_path": "data/pet_small/gallery/scottish_terrier_113.jpg",
+        "breed": "scottish_terrier",
+        "species": "dog",
+        "distance": 0.5272092948036554,
+        "breed_match": true,
+        "species_match": true
+      },
+      {
+        "rank": 3,
+        "id": "yorkshire_terrier_107",
+        "image_path": "data/pet_small/gallery/yorkshire_terrier_107.jpg",
+        "breed": "yorkshire_terrier",
+        "species": "dog",
+        "distance": 0.5461485056242125,
+        "breed_match": false,
+        "species_match": true
+      },
+      {
+        "rank": 4,
+        "id": "english_setter_115",
+        "image_path": "data/pet_small/gallery/english_setter_115.jpg",
+        "breed": "english_setter",
+        "species": "dog",
+        "distance": 0.5830099914101119,
+        "breed_match": false,
+        "species_match": true
+      },
+      {
+        "rank": 5,
+        "id": "scottish_terrier_117",
+        "image_path": "data/pet_small/gallery/scottish_terrier_117.jpg",
+        "breed": "scottish_terrier",
+        "species": "dog",
+        "distance": 0.5878222542987211,
+        "breed_match": true,
+        "species_match": true
+      }
+    ]
+  }
+}

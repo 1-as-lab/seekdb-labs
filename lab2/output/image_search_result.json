@@ -1,0 +1,73 @@
+{
+  "query": {
+    "id": "Abyssinian_2",
+    "image_path": "data/pet_small/query/Abyssinian_2.jpg",
+    "breed": "Abyssinian",
+    "species": "cat",
+    "class_id": 1
+  },
+  "top_k": 5,
+  "results": [
+    {
+      "rank": 1,
+      "id": "Abyssinian_108",
+      "image_path": "data/pet_small/gallery/Abyssinian_108.jpg",
+      "breed": "Abyssinian",
+      "species": "cat",
+      "distance": 0.49747876789472767,
+      "breed_match": true,
+      "species_match": true
+    },
+    {
+      "rank": 2,
+      "id": "Abyssinian_102",
+      "image_path": "data/pet_small/gallery/Abyssinian_102.jpg",
+      "breed": "Abyssinian",
+      "species": "cat",
+      "distance": 0.5063409041540347,
+      "breed_match": true,
+      "species_match": true
+    },
+    {
+      "rank": 3,
+      "id": "Abyssinian_114",
+      "image_path": "data/pet_small/gallery/Abyssinian_114.jpg",
+      "breed": "Abyssinian",
+      "species": "cat",
+      "distance": 0.5205390913620551,
+      "breed_match": true,
+      "species_match": true
+    },
+    {
+      "rank": 4,
+      "id": "Abyssinian_11",
+      "image_path": "data/pet_small/gallery/Abyssinian_11.jpg",
+      "breed": "Abyssinian",
+      "species": "cat",
+      "distance": 0.5287543891607329,
+      "breed_match": true,
+      "species_match": true
+    },
+    {
+      "rank": 5,
+      "id": "Abyssinian_113",
+      "image_path": "data/pet_small/gallery/Abyssinian_113.jpg",
+      "breed": "Abyssinian",
+      "species": "cat",
+      "distance": 0.5305988777878277,
+      "breed_match": true,
+      "species_match": true
+    }
+  ],
+  "metrics": {
+    "breed_precision_at_1": 1.0,
+    "breed_precision_at_3": 1.0,
+    "breed_precision_at_5": 1.0,
+    "breed_hit_at_1": true,
+    "breed_hit_at_3": true,
+    "breed_hit_at_5": true,
+    "species_precision_at_1": 1.0,
+    "species_precision_at_3": 1.0,
+    "species_precision_at_5": 1.0
+  }
+}
